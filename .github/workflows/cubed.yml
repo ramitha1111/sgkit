@@ -11,6 +11,7 @@ jobs:
     # This workflow only runs on the origin org
     # if: github.repository_owner == 'sgkit-dev'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     strategy:
       matrix:
         python-version: ["3.12", "3.13", "3.14"]
